@@ -21,7 +21,7 @@ Our implementation is heavily inspired by the work of Wang et al. in the **[Hier
     }
     ```
 
-![HRM Diagram](https://user-images.githubusercontent.com/12345678/1000265999-abcdef.png)  *<- Placeholder for the image you provided.*
+![HRM Diagram](https://github.com/sapientinc/HRM/blob/main/assets/hrm.png)  
 
 ### 1.1. Conceptual Overview
 
